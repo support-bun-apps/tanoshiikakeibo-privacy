@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tanoshii Kakeibo</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 { font-size: 24px; border-bottom: 2px solid #333; padding-bottom: 10px; margin-bottom: 24px; }
+        h2 { font-size: 18px; margin-top: 32px; color: #000; }
+        h3 { font-size: 16px; margin-top: 20px; }
+        p, li { font-size: 15px; }
+        ul { padding-left: 22px; }
+        li { margin-bottom: 8px; }
+        code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; }
+        a { color: #1a5fb4; }
+        .lang { text-align: right; font-size: 13px; margin-bottom: 8px; }
+        .footer { margin-top: 50px; font-size: 13px; color: #999; text-align: center; }
+        @media (max-width: 600px) { .container { padding: 24px 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang"><a href="../">日本語</a></div>
+    <h1>Tanoshii Kakeibo Privacy Policy</h1>
+    <p>BunDev, an individual developer ("we", "us"), sets out this Privacy Policy to explain how user information is handled in the app "Tanoshii Kakeibo" (the "App").</p>
+    <p>This English version is provided for convenience. If it differs from the <a href="../">Japanese version</a>, the Japanese version prevails.</p>
+
+    <h2>1. Our basic approach</h2>
+    <p>We never collect the information you enter in the App. Your data is stored on your own device. The only exception is the feature that saves a backup to your own Google Drive, and only when you choose to use it (Section 4). That backup does not pass through any server of ours, and we cannot see its contents. We do not use any analytics SDK, advertising SDK or crash reporting service.</p>
+
+    <h2>2. Where your data is stored</h2>
+    <p>The records, budgets, settings and other data you enter are stored in the App's private storage on your device. Android does not allow other apps to read this storage. The App does not add its own encryption to your data. If other people may use your phone, you can turn on "Lock" in the settings so that the App opens only with your phone's screen lock (biometrics, PIN or pattern).</p>
+
+    <h2>3. Information stored on your device and how it is used</h2>
+    <p>The following is stored on your device and is never sent to any server of ours.</p>
+    <ul>
+        <li><strong>Budget book data</strong>: records of money received and money spent (amount, date, category, payment method, memo), categories, budgets, fixed costs, calendar stamps and records in the trash are stored in a database on your device. If you make more than one budget book, each book has its own database. Each budget book also keeps the currency you chose for it.</li>
+        <li><strong>Settings</strong>: settings such as the theme, text size, how the month is divided, the lock, the reminder time and the country whose holidays are shown are stored on your device (DataStore).</li>
+        <li><strong>Washi tape pictures</strong>: a tape pattern made from a photo (a part of the chosen photo, cut into a square and made smaller) is stored in the App's private storage. The original photo is not kept.</li>
+        <li><strong>Widget</strong>: the home screen widget works out the budget left and other figures from the budget book data on your device and shows them. You can choose in the settings whether the widget shows amounts.</li>
+        <li><strong>Backup to a file and CSV export</strong>: these run only when you choose to use them. The files they make are <strong>not encrypted</strong>. You choose where they are saved, and nothing is sent to any server of ours.</li>
+        <li><strong>CSV import</strong>: when you choose to import a CSV file (for example, one exported from another budget app or a bank), the App reads only the file you pick in Android's file picker and adds its records to the budget book on your device. The file is not sent anywhere.</li>
+    </ul>
+    <p>If you move to a new phone with Android's device-to-device transfer, your budget book data and settings move to the new phone. The App is not included in Android's automatic backup to Google's cloud.</p>
+
+    <h2>4. Backup to Google Drive</h2>
+    <p>The App can back up your data to your own Google Drive, in case you change phones or your phone breaks. This feature works <strong>only when you choose to use it</strong>. By default, nothing is sent.</p>
+    <ul>
+        <li><strong>What is saved</strong>: one file (zip) holding the databases of all your budget books, your settings and your washi tape pictures. Your support purchase status is not included. It does not pass through any server of ours, and we cannot see its contents. It is sent over Google's encrypted connection (HTTPS).</li>
+        <li><strong>Where it is saved</strong>: the "たのしい家計簿" (Tanoshii Kakeibo) folder in your own Google Drive. For backups you save by hand, only the newest one is kept for each phone, and each save replaces it.</li>
+        <li><strong>Phone mark</strong>: to tell which phone made a backup, an 8-digit number created when the App is installed is added to the file name. This number is random and has nothing to do with device identifiers or any information that identifies you.</li>
+        <li><strong>Auto save</strong>: only if you turn it on, the App saves automatically when you close it, if anything has changed. On Wi-Fi it saves each time you close the App; on mobile data, at most once a day (you can also choose not to save on mobile data). The file to be sent is made for a short time in the App's private storage. Google Drive keeps one backup a day, for the 3 newest days, and older ones are deleted. Auto save is off by default.</li>
+        <li><strong>Access to your Google Account</strong>: only when you allow it on Google's authorization screen, the App uses the Google Drive <code>drive.file</code> scope (access only to files the App itself created). The App does not access or collect your other files, email address, name, contacts or anything else. The access token is used only for a short time on your device; it is not stored or sent anywhere else.</li>
+        <li><strong>Limited use</strong>: information received from Google APIs is used only to save, list, restore and delete old backups. It is not used for any other purpose and is not given to third parties. The App's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+        <li><strong>Deleting and revoking access</strong>: because the backups are in your own Google Drive, you can delete them from Google Drive at any time. Uninstalling the App does not delete the backups on Google Drive. You can revoke the App's access at any time under "Third-party apps &amp; services" in your Google Account.</li>
+        <li><strong>To restore</strong>: you need the same Google Account that was used to make the backup.</li>
+    </ul>
+
+    <h2>5. Permissions</h2>
+    <p>The App uses the following permissions to provide its features. Information obtained with them is never given to third parties.</p>
+    <ul>
+        <li><strong>Internet (INTERNET)</strong>: only to talk to Google Play Billing for buying and restoring the support purchase, to check Google Play for a new version of the App, and, when you use it, to back up to and restore from Google Drive (Section 4).</li>
+        <li><strong>In-app billing (com.android.vending.BILLING)</strong>: to buy and restore the support purchase through Google Play.</li>
+        <li><strong>Biometrics (USE_BIOMETRIC / USE_FINGERPRINT)</strong>: to open the App with your phone's biometrics when you turn on the lock. Biometric information is handled by the Android OS; the App never receives or stores it.</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: for the daily reminder, when you turn it on.</li>
+        <li><strong>Start at boot (RECEIVE_BOOT_COMPLETED)</strong>: to set the daily reminder again after the phone restarts.</li>
+        <li><strong>Network state (ACCESS_NETWORK_STATE)</strong>: to limit auto save on mobile data to once a day. The App only checks whether the current connection is metered (such as mobile data).</li>
+        <li><strong>Wake lock and foreground service (WAKE_LOCK / FOREGROUND_SERVICE)</strong>: to finish sending an auto save file after the App is closed (used by WorkManager, a standard Android library).</li>
+    </ul>
+    <p>The App uses Android's standard photo picker to choose a photo for washi tape, so it does not ask for access to your whole photo library. The App can only use the picture you choose at that moment. CSV import and restoring from a file also use Android's standard file picker, and the App can read only the file you choose.</p>
+
+    <h2>6. Data collection by third-party services</h2>
+    <h3>Google Play Billing (payments)</h3>
+    <p>The App uses Google Play Billing for the support purchase. Payment information is managed by Google, and we never have access to payment details. The only information we receive is whether a purchase has been completed.</p>
+    <h3>Google Play In-App Updates (update notice)</h3>
+    <p>When the App starts, it uses Google Play's in-app update library to check whether a new version is available on Google Play, and if so, shows a notice. This check is handled between your device and Google Play. We do not receive any information from it.</p>
+    <h3>Google Drive / Google Play services (backup)</h3>
+    <p>For the backup in Section 4, the App uses the Google Drive API and the authorization provided by Google Play services. Google's Privacy Policy applies to the handling of your Google Account and Google Drive.</p>
+    <p>Apart from the above, the App does not use any external SDK such as advertising SDKs, analytics SDKs or crash reporting services.</p>
+
+    <h2>7. Children</h2>
+    <p>The App is not designed for any particular age group, and it does not collect personal information from users of any age.</p>
+
+    <h2>8. Changes to this Privacy Policy</h2>
+    <p>We may change this Policy. If we make an important change, we will post the changed Policy on this page.</p>
+
+    <h2>9. Contact</h2>
+    <p>BunDev<br>
+        Address: Hamamatsucho Daiya Building 2F, 2-2-15 Hamamatsucho, Minato-ku, Tokyo 105-0013, Japan<br>
+        Email: support.bun.apps@gmail.com</p>
+
+    <div class="footer">
+        Last updated: December 5, 2026<br>
+        © 2026 BunDev
+    </div>
+</div>
+</body>
+</html>
