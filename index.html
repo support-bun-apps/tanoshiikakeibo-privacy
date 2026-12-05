@@ -29,12 +29,14 @@
         li { margin-bottom: 8px; }
         code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; }
         a { color: #1a5fb4; }
+        .lang { text-align: right; font-size: 13px; margin-bottom: 8px; }
         .footer { margin-top: 50px; font-size: 13px; color: #999; text-align: center; }
         @media (max-width: 600px) { .container { padding: 24px 16px; } }
     </style>
 </head>
 <body>
 <div class="container">
+    <div class="lang"><a href="en/">English</a></div>
     <h1>たのしい家計簿 プライバシーポリシー</h1>
     <p>個人開発者BunDev（以下「当方」）は、本アプリケーション「たのしい家計簿」（以下「本アプリ」）におけるユーザーの情報の取り扱いについて、以下の通りプライバシーポリシーを定めます。</p>
 
@@ -52,6 +54,7 @@
         <li><strong>マスキングテープの画像</strong>：写真から作ったマスキングテープの柄（選んだ写真の一部を正方形に切り抜き、縮小したもの）は、端末内の本アプリ専用領域に保存されます。元の写真は保存しません。</li>
         <li><strong>ウィジェット</strong>：ホーム画面ウィジェットは、端末内の家計簿のデータから予算の残り等を計算して表示します。ウィジェットに金額を出すかどうかは設定で変えられます。</li>
         <li><strong>ファイルへのバックアップ・CSVの書き出し</strong>：ユーザーが任意で実行するものです。作られるファイルは<strong>暗号化されていません</strong>。保存先はユーザー自身が選択し、当方のサーバーには一切送信されません。</li>
+        <li><strong>CSVの取り込み</strong>：ユーザーが任意で実行するものです。ほかの家計簿アプリや銀行のCSVファイルなど、ユーザーがAndroidのファイル選択画面で選んだファイルだけを読み、記録を端末内の家計簿に追加します。ファイルを外部に送信することはありません。</li>
     </ul>
     <p>スマートフォンの機種変更で、Androidの「端末どうしのデータ移行」を使った場合は、家計簿のデータと設定が新しいスマートフォンに移ります。Googleのクラウドへの自動バックアップ（Androidのバックアップ機能）の対象にはしていません。</p>
 
@@ -71,7 +74,7 @@
     <h2>5. 権限の使用について</h2>
     <p>本アプリは機能提供のため、以下の権限を使用します。取得した情報を第三者に提供することはありません。</p>
     <ul>
-        <li><strong>インターネット (INTERNET)</strong>：応援の購入・復元のためのGoogle Play Billingとの通信、およびユーザーが利用した場合のGoogleドライブへのバックアップ・復元（第4条）にのみ使用します。</li>
+        <li><strong>インターネット (INTERNET)</strong>：応援の購入・復元のためのGoogle Play Billingとの通信、Google Playに本アプリの新しいバージョンがあるかの確認、およびユーザーが利用した場合のGoogleドライブへのバックアップ・復元（第4条）にのみ使用します。</li>
         <li><strong>アプリ内課金 (com.android.vending.BILLING)</strong>：Google Play を通じた応援の購入・復元のため。</li>
         <li><strong>生体認証 (USE_BIOMETRIC / USE_FINGERPRINT)</strong>：ユーザーがロックをオンにした場合に、スマートフォンの生体認証でアプリを開くため。生体情報そのものはAndroid OSが管理し、本アプリが取得・保存することはありません。</li>
         <li><strong>通知 (POST_NOTIFICATIONS)</strong>：ユーザーがオンにした場合の毎日の通知のため。</li>
@@ -79,13 +82,15 @@
         <li><strong>ネットワーク状態の確認 (ACCESS_NETWORK_STATE)</strong>：じどう保存をモバイル通信のときに1日1回までに抑えるため、現在の接続が従量制（モバイル通信等）かどうかのみを確認します。</li>
         <li><strong>スリープの制御・フォアグラウンドサービス (WAKE_LOCK / FOREGROUND_SERVICE)</strong>：じどう保存のファイルを、アプリを閉じた後に最後まで送るため（Androidの標準ライブラリ WorkManager が使用します）。</li>
     </ul>
-    <p>なお、マスキングテープにする写真の選択にはAndroid標準のフォトピッカーを使用しているため、<strong>写真ライブラリ全体へのアクセス権限は要求しません</strong>。本アプリが扱えるのはユーザーがその場で選択した画像のみです。</p>
+    <p>なお、マスキングテープにする写真の選択にはAndroid標準のフォトピッカーを使用しているため、<strong>写真ライブラリ全体へのアクセス権限は要求しません</strong>。本アプリが扱えるのはユーザーがその場で選択した画像のみです。CSVの取り込みとファイルからの復元も、Android標準のファイル選択画面を使用し、本アプリが読めるのはユーザーが選択したファイルのみです。</p>
 
     <h2>6. 第三者サービスによるデータ収集</h2>
     <h3>Google Play Billing（決済）</h3>
     <p>応援の提供に「Google Play Billing」を利用しています。決済情報はGoogle社によって管理され、当方が決済詳細情報にアクセスすることはありません。当方が受け取るのは「購入が完了したかどうか」の情報のみです。</p>
     <h3>Google ドライブ／Google Play 開発者サービス（バックアップ）</h3>
     <p>第4条のバックアップのために、GoogleドライブのAPIと、Google Play 開発者サービスによる認可の仕組みを利用しています。Googleアカウントおよびドライブの取り扱いについては、Google社のプライバシーポリシーが適用されます。</p>
+    <h3>Google Play アプリ内アップデート（更新のお知らせ）</h3>
+    <p>本アプリは起動したときに、Google Playのアプリ内アップデートの仕組みを使って、Google Playに新しいバージョンがあるかを確認し、ある場合はお知らせを表示します。この確認はユーザーの端末とGoogle Playの間で行われ、当方が情報を受け取ることはありません。</p>
     <p>上記以外の広告SDK・分析SDK・クラッシュレポートサービス等の外部SDKは一切使用していません。</p>
 
     <h2>7. お子様の利用について</h2>
@@ -101,6 +106,7 @@
 
     <div class="footer">
         制定日：2026年11月19日<br>
+        改定日：2026年12月5日<br>
         © 2026 BunDev
     </div>
 </div>
