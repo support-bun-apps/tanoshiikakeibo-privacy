@@ -77,8 +77,8 @@
         <li><strong>インターネット (INTERNET)</strong>：応援の購入・復元のためのGoogle Play Billingとの通信、Google Playに本アプリの新しいバージョンがあるかの確認、およびユーザーが利用した場合のGoogleドライブへのバックアップ・復元（第4条）にのみ使用します。</li>
         <li><strong>アプリ内課金 (com.android.vending.BILLING)</strong>：Google Play を通じた応援の購入・復元のため。</li>
         <li><strong>生体認証 (USE_BIOMETRIC / USE_FINGERPRINT)</strong>：ユーザーがロックをオンにした場合に、スマートフォンの生体認証でアプリを開くため。生体情報そのものはAndroid OSが管理し、本アプリが取得・保存することはありません。</li>
-        <li><strong>通知 (POST_NOTIFICATIONS)</strong>：ユーザーがオンにした場合の毎日の通知のため。</li>
-        <li><strong>起動完了受信 (RECEIVE_BOOT_COMPLETED)</strong>：端末の再起動後に毎日の通知を登録し直すため。</li>
+        <li><strong>通知 (POST_NOTIFICATIONS)</strong>：ユーザーがオンにした場合の毎日の通知・毎月のまとめ・保存のお知らせのため。</li>
+        <li><strong>起動完了受信 (RECEIVE_BOOT_COMPLETED)</strong>：端末の再起動後に通知を登録し直すため。</li>
         <li><strong>ネットワーク状態の確認 (ACCESS_NETWORK_STATE)</strong>：じどう保存をモバイル通信のときに1日1回までに抑えるため、現在の接続が従量制（モバイル通信等）かどうかのみを確認します。</li>
         <li><strong>スリープの制御・フォアグラウンドサービス (WAKE_LOCK / FOREGROUND_SERVICE)</strong>：じどう保存のファイルを、アプリを閉じた後に最後まで送るため（Androidの標準ライブラリ WorkManager が使用します）。</li>
     </ul>
@@ -106,7 +106,7 @@
 
     <div class="footer">
         制定日：2026年11月19日<br>
-        改定日：2026年12月5日<br>
+        改定日：2026年12月6日<br>
         © 2026 BunDev
     </div>
 </div>
